@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Roz | Everyday goods for desk, kitchen and bag</title>
+  <meta name="description" content="Everyday goods for your desk, your kitchen and your bag.">
+  <link rel="icon" href="/images/tiffin.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.css">
+  <script type="module" src="/js/home.js"></script>
+</head>
+<body>
+  <header id="site-header"></header>
+  <main>
+    <div class="intro">
+      <h1>Good things for everyday use</h1>
+    </div>
+    <form id="filters" role="search">
+      <div id="categories" role="group" aria-label="Category"></div>
+      <input id="search" type="search" placeholder="Search products" aria-label="Search products" autocomplete="off">
+      <select id="sort" aria-label="Sort products">
+        <option value="featured">Featured</option>
+        <option value="price-low">Price: low to high</option>
+        <option value="price-high">Price: high to low</option>
+        <option value="name">Name: A to Z</option>
+      </select>
+      <span id="result-count" role="status"></span>
+    </form>
+    <ul id="products" class="tiles"></ul>
+    <div id="empty"></div>
+  </main>
+</body>
+</html>

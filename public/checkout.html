@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Checkout | Roz</title>
+  <link rel="icon" href="/images/tiffin.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.css">
+  <script type="module" src="/js/checkout.js"></script>
+</head>
+<body>
+  <header id="site-header"></header>
+  <main>
+    <div class="page" id="checkout" hidden>
+      <p class="crumb"><a href="/cart">Back to cart</a></p>
+      <h1>Checkout</h1>
+      <form id="checkout-form" class="split" method="post" novalidate>
+        <div class="form">
+          <p class="form-error" role="alert"></p>
+          <div>
+            <label for="name">Full name</label>
+            <input id="name" name="name" autocomplete="name" maxlength="80" aria-describedby="name-error">
+            <p class="field-error" id="name-error"></p>
+          </div>
+          <div>
+            <label for="phone">Mobile number</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel-national" aria-describedby="phone-error">
+            <p class="field-error" id="phone-error"></p>
+          </div>
+          <div>
+            <label for="address">House number and street</label>
+            <textarea id="address" name="address" autocomplete="street-address" maxlength="300" aria-describedby="address-error"></textarea>
+            <p class="field-error" id="address-error"></p>
+          </div>
+          <div class="form-pair">
+            <div>
+              <label for="city">City</label>
+              <input id="city" name="city" autocomplete="address-level2" maxlength="80" aria-describedby="city-error">
+              <p class="field-error" id="city-error"></p>
+            </div>
+            <div>
+              <label for="pincode">PIN code</label>
+              <input id="pincode" name="pincode" inputmode="numeric" autocomplete="postal-code" aria-describedby="pincode-error">
+              <p class="field-error" id="pincode-error"></p>
+            </div>
+          </div>
+        </div>
+        <aside class="summary">
+          <ul id="order-lines"></ul>
+          <div class="summary-total"><span>Total</span><strong id="order-total"></strong></div>
+          <p class="muted">Pay in cash when your order arrives. Delivery is free.</p>
+          <button class="button" type="submit">Place order</button>
+        </aside>
+      </form>
+    </div>
+  </main>
+</body>
+</html>

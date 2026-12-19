@@ -1,0 +1,20 @@
+{
+  "name": "simple-ecommerce-store",
+  "version": "1.0.0",
+  "description": "A basic e-commerce store built with Express, SQLite and plain HTML, CSS and JavaScript",
+  "type": "module",
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "test": "node --test",
+    "make-admin": "node scripts/make-admin.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "private": true,
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

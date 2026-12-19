@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log in | Roz</title>
+  <link rel="icon" href="/images/tiffin.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="/css/style.css">
+  <script type="module" src="/js/account.js"></script>
+</head>
+<body>
+  <header id="site-header"></header>
+  <main>
+    <div class="page page-narrow">
+      <h1>Log in</h1>
+      <form class="form" data-api="/auth/login" method="post">
+        <p class="form-error" role="alert"></p>
+        <div>
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div>
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" required>
+        </div>
+        <button class="button" type="submit">Log in</button>
+      </form>
+      <p class="muted">New here? <a id="switch" href="/register">Create an account</a></p>
+    </div>
+  </main>
+</body>
+</html>
